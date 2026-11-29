@@ -1,4 +1,23 @@
 Kết nối docker và ae sẽ truy cập được vào trang localhost: http://localhost:5500
+Tải ảnh từ drive về và sắp xếp nó như sau: https://drive.google.com/drive/folders/1Rya2szMuOf-Z5MrWwP_Hbi1IfKn0VQcd?usp=drive_link
+Thư muc có câu trúc:
+DroneProject/
+├── data/
+│   ├── processed/
+│   │   └── BTLXLA_cog.tif
+│   ├── analysis/
+│   │   └── BTLXLA_VARI_cog.tif
+│   └── yolo/
+│       └── predictions/
+│           └── yolo_obb.geojson
+│
+├── webgis/
+│   ├── index.html
+│   ├── app.js
+│   └── style.css
+│
+└── server.py
+
 B1: Buộc tải bài tập lớn này về máy.
 B2: Chạy lần lượt lệnh này trong powershell:
   cd 'thư mục gốc'\DroneProject
