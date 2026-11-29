@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10243a">
+  <title>Drone WebGIS | Phân tích ảnh UAV</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://unpkg.com/@geoman-io/leaflet-geoman-free@2.18.0/dist/leaflet-geoman.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">UAV</div>
+      <div>
+        <h1>DRONE <span>WEB GIS</span></h1>
+        <p>Trực quan hóa ảnh viễn thám &amp; phân tích Yolo</p>
+      </div>
+    </div>
+    <div class="header-meta">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span id="connectionStatus">Đang khởi tạo bản đồ...</span>
+    </div>
+  </header>
+
+  <main class="map-shell">
+    <div id="map" aria-label="Bản đồ WebGIS"></div>
+    <div class="map-hint">Dùng con lăn để zoom · Chọn lớp bản đồ ở góc dưới trái</div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/@geoman-io/leaflet-geoman-free@2.18.0/dist/leaflet-geoman.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

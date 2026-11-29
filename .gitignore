@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# YOLO models and training outputs
+runs/
+*.pt
+*.pth
+*.onnx
+
+# Large drone imagery
+data/original/
+data/processed/*.tif
+data/analysis/*.tif
+
+# YOLO training datasets
+data/yolo/unlabeled/
+data/yolo/cvat_export_v1/
+data/yolo/cvat_export_v2/
+data/yolo/dataset_obb_v3/
+
+# Local secrets
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+*.aux.xml
+*.tif
