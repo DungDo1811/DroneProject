@@ -1,5 +1,5 @@
 Kết nối docker và ae sẽ truy cập được vào trang localhost: http://localhost:5500
-Tải ảnh từ drive về và sắp xếp nó như sau: https://drive.google.com/drive/folders/1Rya2szMuOf-Z5MrWwP_Hbi1IfKn0VQcd?usp=drive_link
+Tải ảnh từ drive về và sắp xếp nó như sau: https://drive.google.com/drive/folders/1Rya2szMuOf-Z5MrWwP_Hbi1IfKn0VQcd?usp=sharing
 Thư muc có câu trúc:
 DroneProject/
 ├── data/
