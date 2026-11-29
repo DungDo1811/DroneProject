@@ -4,6 +4,7 @@ B2: Chạy lần lượt lệnh này trong powershell:
   cd 'thư mục gốc'\DroneProject
   python server.py
 B3: Trên laptop ae đã có docker và chạy lệnh này trong powershell tab mới:
+  cd 'thư mục gốc'\DroneProject
   docker run --rm -p 8000:8000 `
   -v "${PWD}\data\processed:/data" `
   -v "${PWD}\data\analysis:/analysis" `
