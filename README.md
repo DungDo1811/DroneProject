@@ -1,7 +1,7 @@
 Kết nối docker và ae sẽ truy cập được vào trang localhost: http://localhost:5500
 B1: Buộc tải bài tập lớn này về máy.
 B2: Chạy lần lượt lệnh này trong powershell:
-  cd DroneProject
+  cd 'thư mục gốc'\DroneProject
   python server.py
 B3: Trên laptop ae đã có docker và chạy lệnh này trong powershell tab mới:
   docker run --rm -p 8000:8000 `
