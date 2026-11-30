@@ -16,6 +16,7 @@ DroneProject/
 │   ├── app.js
 │   └── style.css
 │
+<<<<<<< HEAD
 │
 ├── start_webgis.bat
 ├── server.py
