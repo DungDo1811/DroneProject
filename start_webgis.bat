@@ -48,4 +48,3 @@ echo       DRONE WEBGIS STARTED
 echo =====================================
 echo.
 pause
-
